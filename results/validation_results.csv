@@ -1,0 +1,16 @@
+Filename,Category,Matching_Packets,Detection_Score,Expected,Predicted,Correct,Processing_Time
+suspicious_01.pcapng,suspicious,20,5,Suspicious,Suspicious,True,0.083399
+suspicious_02.pcapng,suspicious,20,5,Suspicious,Suspicious,True,0.086021
+suspicious_03.pcapng,suspicious,20,5,Suspicious,Suspicious,True,0.093354
+suspicious_04.pcapng,suspicious,20,5,Suspicious,Suspicious,True,0.08942
+suspicious_05.pcapng,suspicious,20,5,Suspicious,Suspicious,True,0.093173
+normal_01.pcapng,normal,0,0,Normal,Normal,True,0.095438
+normal_02.pcapng,normal,0,0,Normal,Normal,True,0.09495
+normal_03.pcapng,normal,0,0,Normal,Normal,True,0.09016
+normal_04.pcapng,normal,0,0,Normal,Normal,True,0.093392
+normal_05.pcapng,normal,0,0,Normal,Normal,True,0.084395
+benign_01.pcapng,benign,3,1,Normal,Normal,True,0.08347
+benign_02.pcapng,benign,3,1,Normal,Normal,True,0.082977
+benign_03.pcapng,benign,3,1,Normal,Normal,True,0.083818
+benign_04.pcapng,benign,3,1,Normal,Normal,True,0.083671
+benign_05.pcapng,benign,3,1,Normal,Normal,True,0.083813

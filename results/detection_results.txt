@@ -1,0 +1,60 @@
+
+=======================================================
+Capture: suspicious_traffic.pcapng
+Matching packets: 20
+Unique source ports: 20
+Total payload bytes: 431
+Average payload: 21.55
+Average interval: 3.0059
+Interval standard deviation: 0.0019
+
+DETECTION RULE RESULTS
+Repeated transmissions: MATCH
+Small payload size: MATCH
+Regular transmission frequency: MATCH
+Low timing variation: MATCH
+Multiple source ports: MATCH
+
+Detection score: 5 / 5
+ALERT: Suspicious traffic pattern detected
+=======================================================
+
+=======================================================
+Capture: normal_traffic.pcapng
+Matching packets: 0
+Unique source ports: 0
+Total payload bytes: 0
+Average payload: 0
+Average interval: N/A
+Interval standard deviation: N/A
+
+DETECTION RULE RESULTS
+Repeated transmissions: NO MATCH
+Small payload size: NO MATCH
+Regular transmission frequency: NO MATCH
+Low timing variation: NO MATCH
+Multiple source ports: NO MATCH
+
+Detection score: 0 / 5
+RESULT: No suspicious pattern detected
+=======================================================
+
+=======================================================
+Capture: benign_tcp_traffic.pcapng
+Matching packets: 3
+Unique source ports: 1
+Total payload bytes: 65
+Average payload: 21.6667
+Average interval: 12.1507
+Interval standard deviation: 5.1098
+
+DETECTION RULE RESULTS
+Repeated transmissions: NO MATCH
+Small payload size: MATCH
+Regular transmission frequency: NO MATCH
+Low timing variation: NO MATCH
+Multiple source ports: NO MATCH
+
+Detection score: 1 / 5
+RESULT: No suspicious pattern detected
+=======================================================

@@ -1,0 +1,25 @@
+
+KEYLOGGER DETECTION PERFORMANCE EVALUATION
+==========================================
+
+Total captures: 15
+
+CONFUSION MATRIX
+True Positives: 5
+True Negatives: 10
+False Positives: 0
+False Negatives: 0
+
+PERFORMANCE METRICS
+Accuracy: 100.00%
+Precision: 100.00%
+Recall: 100.00%
+F1-score: 100.00%
+False Positive Rate: 0.00%
+False Negative Rate: 0.00%
+
+PROCESSING TIME
+Average: 0.088097 seconds
+Minimum: 0.082977 seconds
+Maximum: 0.095438 seconds
+Standard deviation: 0.004706 seconds
